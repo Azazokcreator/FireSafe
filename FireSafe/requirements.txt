@@ -1,0 +1,7 @@
+numpy==1.26.4
+opencv-python
+pillow
+tflite-runtime==2.14.0
+adafruit-circuitpython-servokit
+aiohttp
+matplotlib
