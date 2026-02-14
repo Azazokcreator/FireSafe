@@ -1,4 +1,5 @@
 # FireSafe: Autonomous Early Fire Detection System
+![views](https://komarev.com/ghpvc/?username=Azazokcreator&FireSafe&color=brightgreen)
 
 FireSafe is an early fire detection prototype that combines computer vision (CNN) with environmental sensor data to evaluate fire risk in real time.  
 The system is designed for edge deployment on Raspberry Pi and supports remote monitoring and short-term analytics.
@@ -39,3 +40,4 @@ Clone the repository and navigate to the project folder:
 ```bash
 git clone https://github.com/Azazokcreator/FireSafe.git
 cd FireSafe
+
